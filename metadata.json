@@ -1,0 +1,8 @@
+{
+  "name": "JESH EV CHARGER",
+  "description": "JESH EV CHARGER — Premium highway EV fast charging and hospitality destination on NH-40 near Mydukur, Kadapa District, Andhra Pradesh. Charge. Refresh. Restart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
